@@ -1,0 +1,9 @@
+data:
+  raw_path: "data/raw/diabetes.csv"
+  processed_path: "data/processed/diabetes_processed.csv"
+
+model:
+  path: "models/linear_model.pkl"
+
+logging:
+  log_file: "logs/project.log"
